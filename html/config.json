@@ -1,0 +1,16 @@
+{
+    "action_deposit": "إيداع",
+    "action_withdraw": "سحب",
+    "action_transfer": "تحويل مالي",
+    "action_pincode": "رمز PIN",
+    "current_balance": "الرصيد الحالي",
+    "welcome_back": "مرحباً بك مجدداً",
+    "enter_amount": "أدخل المبلغ...",
+    "enter_id": "أدخل المعرف (ID)...",
+    "enter_pin": "أدخل رمز PIN...",
+    "confirm": "تأكيد",
+    "cancel": "إلغاء",
+    "loading": "جاري التحميل...",
+    "success": "تمت العملية بنجاح",
+    "error": "حدث خطأ ما"
+}
